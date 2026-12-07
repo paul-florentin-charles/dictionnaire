@@ -350,7 +350,7 @@ d’un évènement, [entrain](#entrain), enjouement.
 - **_atavisme_**
 > _(nom masculin)_ réapparition spontanée d’un caractère ancestral chez un descendant.
 
-- **_atrabilaire_**
+- **_<a id="atrabilaire">atrabilaire</a>_**
 > _(adjectif)_ extrêmement irritable et désagréable, [irascible](#irascible).
 
 - **_attentionné_**
@@ -716,10 +716,10 @@ désordre lié aux évènements de mai 1968.
 
 - **_chryséléphantin_**
 > 1. _(nom masculin)_ méthode de sculpture apparue en Grèce antique, utilisant des
-plaques d’ivoire et d’or assemblées sur une ossature en bois ; une statue conçue avec cette technique est
+plaques d’[ivoire](#ivoire) et d’or assemblées sur une ossature en bois ; une statue conçue avec cette technique est
 appelée une chryséléphantine.
 >
-> 3. _(adjectif)_ qui est composé d’or et d’ivoire.
+> 3. _(adjectif)_ qui est composé d’or et d’[ivoire](#ivoire).
 
 ## <a id="ci">_ci_</a> [&uarr;](#c)
 
@@ -2095,9 +2095,12 @@ _e.g._ faire une crise d'hystérie.
 - **_illettrisme_**
 > _(nom masculin)_ incapacité grande à écrire et à lire.
 
+- **_illuner_**
+> _(verbe transitif)_ illuminer par la lune ; néologisme mis au point par Rimbaud.
+
 ## <a id="im">_im_</a> [&uarr;](#i)
 
-- **_immanent_**
+- **_<a id="immanent">immanent</a>_**
 > _(adjectif)_ en philosophie, qui est propre à un objet, qui fait partie de son [essence](#essence).
 
 - **_immarcescible_**
@@ -2170,20 +2173,27 @@ _e.g._ faire une crise d'hystérie.
 - **_intrépide_**
 > _(adjectif)_ qui ne recule pas devant l'inattendu ou le danger ; brave, courageux, presque téméraire.
 
-intrinsèque
+- **_intrinsèque_**
+>  _(adjectif)_ inséparable d'un objet, propre à son identité ; essentiel, [immanent](#immanent).
 
 ## <a id="ir">_ir_</a> [&uarr;](#i)
 
 - **_<a id="irascible">irascible</a>_**
+>  _(adjectif)_ se dit d'une personne prompte à l'énervement, particulièrement irritable
+> ; [atrabilaire](#atrabilaire).
 
 - **_ire_**
 > _(nom féminin)_ colère, _i.e._ l'ire de Poséidon se traduisant par des flots en furie.
 
-iris
+- **_iris_**
+> _(nom masculin)_ zone généralement colorée de l'œil qui entoure la pupille.
+> Chez l'être humain, elle est souvent une nuance de marron, mais plus rarement bleue, noisette, verte ou même grise. 
 
 ## <a id="is">_is_</a> [&uarr;](#i)
 
-isthme
+- **_isthme_**
+> _(nom masculin) (géographie)_ fin bras de terre entouré d'étendues d'eau.
+> Son équivalent maritime est le détroit.
 
 ## <a id="it">_it_</a> [&uarr;](#i)
 
@@ -2191,7 +2201,9 @@ itération
 
 ## <a id="iv">_iv_</a> [&uarr;](#i)
 
-ivoire
+- **_<a id="ivoire">ivoire</a>_**
+> _(nom masculin)_ matière blanche et dure, constituante des défenses et dents de certains animaux,
+> tels que l'éléphant, le rhinocéros ou l'hippopotame ; _(par métonymie)_ d'un blanc immaculé.
 
 ivresse
 
@@ -2258,9 +2270,9 @@ judaïsme
 
 ---
 
-# K
+# <a id="k"><center>K</center></a>
 
-## _kh_
+## _<a id="kh">kh</a>_ [&uarr;](#k)
 
 khan
 
@@ -2270,9 +2282,9 @@ khan
 
 ---
 
-# L
+# <a id="l"><center>L</center></a>
 
-## _la_
+## _<a id="la">la</a>_ [&uarr;](#l)
 
 lacédémonien
 
@@ -2296,7 +2308,7 @@ lascif
 
 laxiste
 
-## _le_
+## _<a id="le">le</a>_ [&uarr;](#l)
 
 lemme
 
@@ -2308,7 +2320,7 @@ léviter
 
 lexique
 
-## _li_
+## _<a id="li">li</a>_ [&uarr;](#l)
 
 libéralisme
 
@@ -2324,7 +2336,7 @@ littérature
 
 liturgie
 
-## _lo_
+## _<a id="lo">lo</a>_ [&uarr;](#l)
 
 logorrhée
 
@@ -2334,7 +2346,7 @@ loufoque
 
 loyauté
 
-## _lu_
+## _<a id="lu">lu</a>_ [&uarr;](#l)
 
 lubie
 
@@ -2352,7 +2364,7 @@ luminescent
 
 ---
 
-# M
+# <a id="m"><center>M</center></a>
 
 <a id="macabre">macabre</a>
 
@@ -2456,7 +2468,7 @@ musser
 
 ---
 
-# N
+# <a id="n"><center>N</center></a>
 
 nacelle
 
@@ -2514,7 +2526,7 @@ nouvelle
 
 ---
 
-# O
+# <a id="o"><center>O</center></a>
 
 oasis
 
@@ -2580,7 +2592,7 @@ ouvrier
 
 ---
 
-# P
+# <a id="p"><center>P</center></a>
 
 pagophile
 
@@ -2691,7 +2703,7 @@ putréfaction
 
 ---
 
-# Q
+# <a id="q"><center>Q</center></a>
 
 qualité
 
@@ -2719,7 +2731,7 @@ quintessence
 
 ---
 
-# R
+# <a id="r"><center>R</center></a>
 
 <a id="rachitique">rachitique</a>
 
@@ -2779,6 +2791,8 @@ rouage
 
 roubignolle
 
+rubigineux
+
 rustique
 
 ---
@@ -2826,6 +2840,8 @@ satiété
 scaphandrier
 
 scintiller
+
+sclère
 
 ## _<a id="se">se</a>_ [&uarr;](#s)
 
@@ -2925,7 +2941,7 @@ synonyme
 
 ---
 
-# T
+# <a id="t"><center>T</center></a>
 
 <a id="taillis">taillis</a>
 
@@ -2977,7 +2993,7 @@ turpide
 
 ---
 
-# U
+# <a id="u"><center>U</center></a>
 
 ubuesque
 
@@ -2999,7 +3015,7 @@ utopie
 
 ---
 
-# V
+# <a id="v"><center>V</center></a>
 
 vaciller
 
@@ -3012,6 +3028,8 @@ vélocité
 ventricule
 
 ventripotent
+
+vernaculaire
 
 vernal
 
@@ -3056,9 +3074,11 @@ vulnérable
 
 ---
 
-# W
+# <a id="w"><center>W</center></a>
 
 wapiti
+
+wilaya
 
 ---
 
@@ -3066,7 +3086,7 @@ wapiti
 
 ---
 
-# X
+# <a id="x"><center>X</center></a>
 
 xénophobe
 
@@ -3075,7 +3095,7 @@ xénophobe
 [Revenir au sommaire](#sommaire)
 
 ---
-# Y
+# <a id="y"><center>Y</center></a>
 
 yourte
 
@@ -3085,7 +3105,7 @@ yourte
 
 ---
 
-# Z
+# <a id="z"><center>Z</center></a>
 
 zéphyr
 
