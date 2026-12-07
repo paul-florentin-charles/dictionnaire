@@ -1172,7 +1172,7 @@ n’importe quel facteur peut-être la raison de cette régression de l’humani
 - **_<a id="ébauche">ébauche</a>_**
 > _(nom féminin)_ approximation, [esquisse](#esquisse), essai, squelette, tentative grossière, croquis.
 
-- **_ébriété_**
+- **_<a id="ébriété">ébriété</a>_**
 > _(nom féminin)_ qualifie l’état d’une personne sous l’emprise de l’alcool, par opposition à la
 sobriété.
 
@@ -2197,7 +2197,8 @@ _e.g._ faire une crise d'hystérie.
 
 ## <a id="it">_it_</a> [&uarr;](#i)
 
-itération
+- **_itération_**
+> _(nom féminin)_ étape définie dans un processus en comprenant a fortiori plusieurs.
 
 ## <a id="iv">_iv_</a> [&uarr;](#i)
 
@@ -2205,7 +2206,9 @@ itération
 > _(nom masculin)_ matière blanche et dure, constituante des défenses et dents de certains animaux,
 > tels que l'éléphant, le rhinocéros ou l'hippopotame ; _(par métonymie)_ d'un blanc immaculé.
 
-ivresse
+- **_ivresse_**
+> _(nom féminin)_ état de conscience altéré induit par une ingestion d'alcool modérée à importante selon la tolérance du consommateur, état d'[ébriété](#ébriété) forte.
+> _(par extension)_ euphorie face à un objet culturel, une œuvre artistique, un état sentimental, etc.
 
 ---
 
@@ -2576,6 +2579,8 @@ oriflamme
 
 <a id="ornement">ornement</a>
 
+orophile
+
 <a id="osmose">osmose</a>
 
 ostentatoire
@@ -2596,6 +2601,8 @@ ouvrier
 
 pagophile
 
+pandiculer
+
 panégyrique
 
 pantagruélique
@@ -2603,6 +2610,8 @@ pantagruélique
 parachever
 
 parcimonie
+
+paréidolie
 
 parricide
 
