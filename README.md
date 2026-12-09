@@ -2227,13 +2227,21 @@ _e.g._ faire une crise d'hystérie.
 
 ## _<a id="ja">ja</a>_ [&uarr;](#j)
 
-jacquerie
+- **_jacquerie_**
+> _(nom féminin)_ révolte populaire d'origine paysanne sous l'Ancien Régime.
+> _(étymologie)_ référence péjorative aux vêtements des insurgés, appelés "jacques", lors de la Grande Jacquerie de 1358. 
 
-jacter
+- **_jacter_**
+> _(verbe intransitif)_ parler bruyamment avec orgueil, compensant ainsi un complexe d'infériorité par des paroles fortes et une gestuelle exagérée 
+> ; pérorer, fanfaronner.
 
-jade
+- **_jade_**
+> 1. _(nom féminin)_ pierre semi-précieuse souvent d'un vert pâle, mais n'excluant pas d'autres couleurs.
+> 2. _(adjectif)_ couleur vert pâle assimilée à la variation commune de cette dernière pierre fine.
 
-jaillir
+- **_jaillir_**
+> _(verbe intransitif)_ surgir brutalement et puissamment d'une manière brève ou continument
+> ; _(e.g.)_ l'eau jaillissante d'une fontaine ou les rayons qui jaillissent quand l'astre solaire dépasse l'horizon. 
 
 jais
 
@@ -2626,6 +2634,8 @@ pauvreté
 pavoiser
 
 pécuniaire
+
+pérorer
 
 perspicace
 
