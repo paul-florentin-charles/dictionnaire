@@ -253,7 +253,7 @@ d’un évènement, [entrain](#entrain), enjouement.
 > _(nom féminin)_ idée antagoniste, littéralement thèse contraire ; figure de style qui se traduit par l’opposition de deux mots non consécutifs dans le texte.
 
 - **_antre_**
-> _(nom féminin)_ repaire, [tanière](#tanière), avec une indéniable connotation péjorative, notamment par un sous-entendu d’isolement et couramment, de lieu de préparation de vils projets.
+> _(nom féminin)_ repaire, [tanière](#tanière), avec une indéniable connotation [péjorative](#péjoratif), notamment par un sous-entendu d’isolement et couramment, de lieu de préparation de vils projets.
 
 - **_<a id="anxiété">anxiété</a>_**
 > _(nom féminin)_ malaise, tourment de l’esprit, stress, [angoisse](#angoisse).
@@ -514,7 +514,7 @@ une branche, une feuille, une fleur ou un fruit ; le bourgeon germe au printemps
 
 - **_boursouflé_**
 > _(adjectif)_ excessivement enflé, sur le point d’éclater ;
-> _(fig)_ se dit péjorativement d’un objet surdimensionné, mais creux.
+> _(fig)_ se dit [péjorativement](#péjoratif) d’un objet surdimensionné, mais creux.
 
 - **_boustifaille_**
 > _(nom féminin)_ repas [copieux](#copieux), fourni ; nourriture, bouffe.
@@ -728,6 +728,10 @@ appelée une chryséléphantine.
 presque nécessairement religieux, sous forme d’un rituel, notamment dans le Judaïsme ou
 l’islam.
 
+- **_circonspect_**
+> _(adjectif)_ qui agit avec prudence, qui inspecte les tenants et aboutissants avant de se lancer ;
+> [précautionneux](#précautionneux), mesuré.
+
 - **_cire_**
 > _(adjectif)_ substance grasse plastique, insoluble dans l’eau, utilisée notamment dans les
 bougies ; originellement le terme faisait exclusivement référence à la cire sécrétée par les
@@ -869,8 +873,8 @@ corbeaux, dont ils sont les homologues de plus petit gabarit.
 > _(adjectif)_ qui ronge, caustique, propriété des acides qui fondent les tissus organiques
 comme les minéraux.
 
-- **_coruscant_**
-> _(adjectif)_ brillant, scintillant, éclatant, nitide.
+- <a id="coruscant">**_coruscant_**</a>
+> _(adjectif)_ brillant, scintillant, éclatant, [nitide](#nitide).
 
 - **_cosmogonie_**
 > _(nom féminin)_ tradition religieuse racontant et expliquant l’origine du monde ; plus
@@ -1093,7 +1097,7 @@ sustentation du tout
 > _(adjectif)_ séparé, clivé, disjoint.
 
 - **_dithyrambique_**
-> _(adjectif)_ élogieux, flatteur, laudatif ; du genre poétique du dithyrambe.
+> _(adjectif)_ élogieux, flatteur, laudatif, [panégyrique](#panégyrique), [thuriféraire](#thuriféraire) ; du genre poétique du dithyrambe.
 
 ## <a id="do">_do_</a> [&uarr;](#d)
 
@@ -1986,7 +1990,8 @@ grandes expressions.
 > _(par extension)_ désigne dans un contexte professionnel, l’ensemble des individus “au-dessus” de quelqu’un.
 
 - **_hiérosolymite_**
-> _(adjectif)_ relatif à Jérusalem.
+> 1. _(nom masculin)_ habitant de Jérusalem.
+> 2. _(adjectif)_ relatif à Jérusalem.
 
 - **_historique_**
 > 1. _(adjectif)_ qui a trait à l’Histoire ;
@@ -2229,7 +2234,7 @@ _e.g._ faire une crise d'hystérie.
 
 - **_jacquerie_**
 > _(nom féminin)_ révolte populaire d'origine paysanne sous l'Ancien Régime.
-> _(étymologie)_ référence péjorative aux vêtements des insurgés, appelés "jacques", lors de la Grande Jacquerie de 1358. 
+> _(étymologie)_ référence [péjorative](#péjoratif) aux vêtements des insurgés, appelés "jacques", lors de la Grande Jacquerie de 1358. 
 
 - **_jacter_**
 > _(verbe intransitif)_ parler bruyamment avec orgueil, compensant ainsi un complexe d'infériorité par des paroles fortes et une gestuelle exagérée 
@@ -2243,7 +2248,9 @@ _e.g._ faire une crise d'hystérie.
 > _(verbe intransitif)_ surgir brutalement et puissamment d'une manière brève ou continument
 > ; _(e.g.)_ l'eau jaillissante d'une fontaine ou les rayons qui jaillissent quand l'astre solaire dépasse l'horizon. 
 
-jais
+- **_jais_**
+> 1. _(nom masculin)_ gemme fossile compacte d'un noir [nitide](#nitide) à l'origine d'une pierre fine du même nom.
+> 2. _(adjectif)_ d'un noir profond et luisant à l'aune de la pierre.
 
 jars
 
@@ -2297,7 +2304,8 @@ khan
 
 ## _<a id="la">la</a>_ [&uarr;](#l)
 
-lacédémonien
+- **_lacédémonien_**
+> _(adjectif) relatif à la cité de Sparte aussi appelée Lacédémone par le passé._
 
 laconique
 
@@ -2509,9 +2517,11 @@ nihilisme
 
 nitescence
 
-nitide
+- <a id="nitide">**_nitide_**</a>
+> _(adjectif)_ qui brille ; [coruscant](#coruscant), scintillant, brillant.
 
-nivéal
+- **_nivéal_**
+> _(adjectif) (botanique)_ se dit d'une plante adaptée à un environnement enneigé. _(par extension)_ relatif à la neige.
 
 noble
 
@@ -2609,9 +2619,13 @@ ouvrier
 
 pagophile
 
+- **_pandémonium_**
+> _(nom masculin)_ capitale de l'Enfer où se rassemblent tous les démons. 
+> _(par extension)_ lieu infernal suintant le vice.
+
 pandiculer
 
-panégyrique
+- <a id="panégyrique">**_panégyrique_**</a>
 
 pantagruélique
 
@@ -2634,6 +2648,9 @@ pauvreté
 pavoiser
 
 pécuniaire
+
+- <a id="péjoratif">**_péjoratif_**</a>
+> _(adjectif)_ considéré négativement dans un contexte sociétal donné.
 
 pérorer
 
@@ -2681,7 +2698,7 @@ pourriture
 
 pragmatique
 
-précautionneux
+- <a id="précautionneux">**_précautionneux_**</a>
 
 prédilection
 
@@ -2986,7 +3003,7 @@ thébaïde
 
 théorème
 
-thuriféraire
+- <a id="thuriféraire">**_thuriféraire_**</a>
 
 tintinnabuler
 
