@@ -2250,7 +2250,7 @@ _e.g._ faire une crise d'hystérie.
 
 - **_jais_**
 > 1. _(nom masculin)_ gemme fossile compacte d'un noir [nitide](#nitide) à l'origine d'une pierre fine du même nom.
-> 2. _(adjectif)_ d'un noir profond et luisant à l'aune de la pierre.
+> 2. _(adjectif)_ d'un noir profond et luisant à l'aune de la pierre en question.
 
 jars
 
